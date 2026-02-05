@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brother's</title> 
+    <script> // JavaScript externo/ / </script>
+    <script src="script.js"></script> 
+    <script> // JavaScript Interno // </script>
+     <script>
+        function mostrarMensaje() {
+            alert ("Interno");
+        }
+    </script>
+</head>
+
+<body>
+   <button onclick="mostrarMensaje()">haz click</button> 
+   <button onclick="mandarLlamar()">haz click</button>
+   <script> // JavaScript Inline // </script>
+   <button onclick="alert('Inline')">Haz clic</button>
+</body>
+
+</html>

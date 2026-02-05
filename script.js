@@ -1,0 +1,3 @@
+function mandarLlamar() {
+    alert("Externo");
+}
